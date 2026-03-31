@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-  <title>Укладка за 3 минуты — 249 lei</title>
+  <title>Плойка — укладка за 3 минуты | 249 lei</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
@@ -38,94 +38,129 @@
       background: #fff;
     }
 
-    /* ── TOPBAR ── */
+    /* ── TOPBAR cu countdown ── */
     .topbar {
       background: linear-gradient(90deg, #bc547c, #a94268);
       color: #fff;
       text-align: center;
       font-size: 12px;
       font-weight: 800;
-      letter-spacing: .06em;
+      letter-spacing: .05em;
       text-transform: uppercase;
-      padding: 9px 12px;
+      padding: 8px 12px;
       position: sticky;
       top: 0;
       z-index: 50;
-      line-height: 1.4;
+      line-height: 1.5;
     }
-    .topbar span { opacity: .6; margin: 0 6px; }
+    .topbar-line1 { font-size: 11px; opacity: .85; margin-bottom: 2px; }
+    .topbar-line2 { font-size: 13px; }
+    #countdown { color: #ffd6e7; font-size: 15px; font-weight: 900; letter-spacing: .08em; }
 
     /* ── HERO ── */
-    .hero { padding: 18px 16px 20px; background: linear-gradient(180deg,#fff 0%,#fdf7f9 100%); }
+    .hero { padding: 16px 16px 18px; background: linear-gradient(180deg,#fff 0%,#fdf7f9 100%); }
+
+    .badge-row { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
 
     .badge {
       display: inline-block;
-      padding: 6px 12px; border-radius: 999px;
+      padding: 5px 11px; border-radius: 999px;
       background: #f5e3ea; color: #a13f67;
       font-size: 11px; font-weight: 800;
       letter-spacing: .06em; text-transform: uppercase;
-      margin-bottom: 12px;
+    }
+    .badge-stock {
+      display: inline-block;
+      padding: 5px 11px; border-radius: 999px;
+      background: #fff3cd; color: #856404;
+      font-size: 11px; font-weight: 800;
+      letter-spacing: .04em;
     }
 
     h1 {
-      font-size: clamp(24px, 7vw, 32px);
+      font-size: clamp(23px, 6.5vw, 30px);
       line-height: 1.1; font-weight: 900;
       color: #2b2230; margin-bottom: 10px;
     }
-
     h1 em { font-style: normal; color: #b04b72; }
 
     .hero-sub {
       font-size: 15px; color: #5f5961;
-      margin-bottom: 16px; line-height: 1.5;
+      margin-bottom: 14px; line-height: 1.5;
     }
 
+    /* media */
     .media-box {
       border-radius: 16px; overflow: hidden;
-      background: #f3edf0; margin-bottom: 14px;
+      background: #f3edf0; margin-bottom: 12px;
+      position: relative;
     }
-
-    .media-box img {
-      width: 100%; border-radius: 16px;
-      display: block;
-    }
-
-    .media-box img[src=""], .media-box img:not([src]) {
-      display: none;
-    }
-
+    .media-box img { width: 100%; display: block; border-radius: 16px; }
     .media-box video {
       width: 100%; display: block;
       border-radius: 16px; background: #000;
-      max-height: 280px; object-fit: cover;
     }
+    .video-play-hint {
+      position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
+      background: rgba(176,75,114,.85); color: #fff;
+      font-size: 11px; font-weight: 800; padding: 4px 12px;
+      border-radius: 999px; white-space: nowrap; pointer-events: none;
+    }
+
+    /* social proof bar */
+    .social-bar {
+      display: flex; align-items: center; gap: 8px;
+      background: #fdf5f8; border: 1px solid #f0e0e8;
+      border-radius: 12px; padding: 10px 12px;
+      margin-bottom: 12px; font-size: 13px; color: #5f5961;
+    }
+    .social-avatars { display: flex; }
+    .social-avatars span {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: linear-gradient(135deg, #bc547c, #a94268);
+      border: 2px solid #fff; display: grid; place-items: center;
+      font-size: 12px; margin-left: -8px; color: #fff; font-weight: 700;
+    }
+    .social-avatars span:first-child { margin-left: 0; }
+    .social-bar b { color: #b04b72; }
+
+    /* stats */
+    .stats-row {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 6px; margin-bottom: 12px;
+    }
+    .stat-card {
+      background: #faf7f8; border: 1px solid #f0e6ea;
+      border-radius: 12px; padding: 10px 6px; text-align: center;
+    }
+    .stat-num {
+      font-size: clamp(20px, 5.5vw, 26px); font-weight: 900;
+      color: #b04b72; line-height: 1;
+    }
+    .stat-label { font-size: 10px; color: #7f7480; margin-top: 3px; line-height: 1.3; }
 
     /* price */
     .price-strip {
       display: flex; align-items: center;
-      justify-content: space-between; gap: 10px;
+      justify-content: space-between; gap: 8px;
       background: #faf7f8;
       border: 1px solid #f0e5ea;
       border-left: 4px solid #b04b72;
       border-radius: 14px; padding: 12px 14px;
       margin-bottom: 12px;
     }
-
-    .price-old-wrap .price-label { font-size: 11px; color: #7f7480; margin-bottom: 3px; }
-    .price-old { font-size: 20px; text-decoration: line-through; color: #8f8690; font-weight: 700; }
-
+    .price-label { font-size: 11px; color: #7f7480; margin-bottom: 3px; }
+    .price-old { font-size: 18px; text-decoration: line-through; color: #8f8690; font-weight: 700; }
+    .price-new { font-size: clamp(28px, 7.5vw, 36px); font-weight: 900; color: #b04b72; line-height: 1; }
     .price-new-wrap { text-align: right; }
-    .price-new-wrap .price-label { font-size: 11px; color: #7f7480; margin-bottom: 3px; }
-    .price-new { font-size: clamp(30px, 8vw, 38px); font-weight: 900; color: #b04b72; line-height: 1; }
-
     .savings-tag {
       background: #b04b72; color: #fff;
-      font-size: 11px; font-weight: 800;
-      padding: 4px 10px; border-radius: 999px;
-      align-self: center;
+      font-size: 12px; font-weight: 900;
+      padding: 5px 10px; border-radius: 999px;
+      align-self: center; white-space: nowrap;
     }
 
-    /* buttons */
+    /* btn */
     .btn {
       display: block; width: 100%;
       text-align: center; padding: 17px 16px;
@@ -133,32 +168,41 @@
       color: #fff; border-radius: 30px;
       font-weight: 900; font-size: clamp(15px, 4.5vw, 17px);
       border: none; cursor: pointer;
-      box-shadow: 0 10px 24px rgba(176,75,114,0.25);
-      transition: transform .1s, opacity .15s;
+      box-shadow: 0 10px 24px rgba(176,75,114,0.3);
+      transition: transform .1s, box-shadow .1s;
+      position: relative;
     }
-    .btn:active { transform: scale(.98); }
+    .btn:active { transform: scale(.98); box-shadow: 0 5px 12px rgba(176,75,114,0.2); }
     .btn:disabled { opacity: .7; cursor: not-allowed; }
+    .btn-pulse {
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 10px 24px rgba(176,75,114,0.3); }
+      50% { box-shadow: 0 10px 32px rgba(176,75,114,0.55); }
+    }
 
     .stock-note {
       text-align: center; font-size: 12px;
-      color: #777; margin-top: 8px; line-height: 1.4;
+      color: #e53935; margin-top: 8px; line-height: 1.4;
+      font-weight: 700;
     }
 
     /* ── SECTIONS ── */
-    .section { padding: 20px 16px 0; border-top: 1px solid #f4ebef; }
+    .section { padding: 18px 16px 0; border-top: 1px solid #f4ebef; }
 
     h2 {
-      font-size: clamp(20px, 5.5vw, 26px);
+      font-size: clamp(19px, 5vw, 24px);
       line-height: 1.15; font-weight: 900;
       color: #2b2230; margin-bottom: 12px;
     }
 
     .section-sub {
       font-size: 14px; color: #5f5961;
-      margin-bottom: 14px; line-height: 1.5;
+      margin-bottom: 12px; line-height: 1.5;
     }
 
-    /* problem list */
+    /* problems */
     .prob-list { display: grid; gap: 8px; }
     .prob-item {
       background: #fdf5f8; border: 1px solid #f0e0e8;
@@ -168,48 +212,56 @@
     }
     .prob-icon { font-size: 18px; flex-shrink: 0; }
 
-    /* benefit list */
+    /* before/after */
+    .ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+    .ba-card { border-radius: 12px; overflow: hidden; position: relative; }
+    .ba-card img { width: 100%; height: 140px; object-fit: cover; display: block; }
+    .ba-label {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      text-align: center; font-size: 11px; font-weight: 900;
+      letter-spacing: .06em; text-transform: uppercase;
+      padding: 6px; color: #fff;
+    }
+    .ba-card.before .ba-label { background: rgba(100,80,90,.7); }
+    .ba-card.after .ba-label { background: rgba(176,75,114,.8); }
+
+    /* benefits */
     .ben-list { display: grid; gap: 8px; }
     .ben-item {
       background: #faf7f8; border: 1px solid #f0e6ea;
       border-radius: 12px; padding: 12px 14px;
       display: flex; align-items: flex-start; gap: 10px;
-      font-size: 14px; line-height: 1.4;
     }
     .ben-check {
-      flex-shrink: 0; width: 20px; height: 20px;
+      flex-shrink: 0; width: 22px; height: 22px;
       border-radius: 50%; background: rgba(176,75,114,0.12);
-      color: #b04b72; font-weight: 900; font-size: 11px;
+      color: #b04b72; font-weight: 900; font-size: 12px;
       display: grid; place-items: center; margin-top: 1px;
     }
     .ben-item strong { color: #a94268; display: block; margin-bottom: 2px; font-size: 14px; }
     .ben-item span { font-size: 13px; color: #6c636b; }
 
-    /* stats row */
-    .stats-row {
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      gap: 8px; margin-bottom: 14px;
-    }
-    .stat-card {
-      background: #faf7f8; border: 1px solid #f0e6ea;
-      border-radius: 12px; padding: 12px 8px; text-align: center;
-    }
-    .stat-num {
-      font-size: clamp(22px, 6vw, 28px); font-weight: 900;
-      color: #b04b72; line-height: 1;
-    }
-    .stat-label { font-size: 11px; color: #7f7480; margin-top: 3px; line-height: 1.3; }
+    /* video */
+    .video-note { font-size: 13px; color: #6a6269; margin-top: 10px; line-height: 1.45; }
 
     /* reviews */
     .reviews-grid { display: grid; gap: 10px; }
     .review {
       background: #faf7f8; border: 1px solid #f0e6ea;
-      border-radius: 12px; padding: 14px;
+      border-radius: 14px; overflow: hidden;
     }
+    .review-img img { width: 100%; max-height: 220px; object-fit: cover; display: block; }
+    .review-body { padding: 12px 14px; }
     .stars { color: #b04b72; font-size: 14px; letter-spacing: 2px; margin-bottom: 6px; }
     .review p { font-size: 13px; color: #5f5961; line-height: 1.5; margin-bottom: 8px; }
     .review-author { font-size: 13px; font-weight: 800; color: #2b2230; }
     .review-city { font-size: 11px; color: #7f7480; }
+    .verified-badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: 10px; font-weight: 700; color: #16a34a;
+      background: rgba(34,197,94,.1); border: 1px solid rgba(34,197,94,.2);
+      border-radius: 999px; padding: 2px 8px; margin-top: 4px;
+    }
 
     /* trust */
     .trust-list { display: grid; gap: 8px; }
@@ -221,20 +273,19 @@
     }
     .trust-icon { font-size: 20px; flex-shrink: 0; }
 
-    /* result caption */
-    .result-caption {
-      margin-top: 12px; font-size: 14px;
-      color: #5f5961; line-height: 1.5;
+    /* phone cta */
+    .phone-cta {
+      display: flex; align-items: center; justify-content: center;
+      gap: 8px; margin-top: 12px;
+      font-size: 14px; color: #5f5961;
     }
+    .phone-cta a { color: #b04b72; font-weight: 800; font-size: 16px; }
 
-    /* video note */
-    .video-note {
-      font-size: 13px; color: #6a6269;
-      margin-top: 10px; line-height: 1.45;
-    }
+    /* result caption */
+    .result-caption { margin-top: 10px; font-size: 14px; color: #5f5961; line-height: 1.5; }
 
     /* ── FORM ── */
-    .form-section { padding: 20px 16px 0; border-top: 1px solid #f4ebef; }
+    .form-section { padding: 18px 16px 0; border-top: 1px solid #f4ebef; }
 
     .form-box {
       background: #fcf8fa;
@@ -249,11 +300,7 @@
       margin-bottom: 6px; line-height: 1.15;
     }
     .form-title em { font-style: normal; color: #b04b72; }
-
-    .form-sub {
-      font-size: 13px; color: #6c636b;
-      margin-bottom: 14px; line-height: 1.45;
-    }
+    .form-sub { font-size: 13px; color: #6c636b; margin-bottom: 14px; line-height: 1.45; }
 
     .input {
       display: block; width: 100%;
@@ -276,11 +323,11 @@
     }
 
     .success-box {
-      display: none; margin-top: 12px; padding: 14px;
+      display: none; margin-top: 12px; padding: 16px;
       background: rgba(34,197,94,.1);
       border: 1px solid rgba(34,197,94,.3); border-radius: 12px;
       font-size: 15px; font-weight: 800;
-      color: #16a34a; text-align: center; line-height: 1.4;
+      color: #16a34a; text-align: center; line-height: 1.5;
     }
 
     .trust-row {
@@ -324,7 +371,7 @@
     .sticky {
       position: fixed; left:0; right:0; bottom:0; z-index:40;
       padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
-      background: linear-gradient(to top, #fff 65%, transparent);
+      background: linear-gradient(to top, #fff 70%, transparent);
     }
     .sticky-inner {
       max-width: 480px; margin: 0 auto;
@@ -332,7 +379,7 @@
       background: #fff; border: 1px solid #f0e0e8;
       border-top: 2px solid #b04b72;
       border-radius: 16px; padding: 10px 12px;
-      box-shadow: 0 -4px 20px rgba(176,75,114,0.1);
+      box-shadow: 0 -4px 20px rgba(176,75,114,0.12);
     }
     .sticky-price small { display:block; font-size:10px; color:#7f7480; }
     .sticky-price strong {
@@ -341,40 +388,55 @@
     }
 
     /* fade-up */
-    .fade-up { opacity:0; transform:translateY(18px); transition: opacity .5s ease, transform .5s ease; }
+    .fade-up { opacity:0; transform:translateY(16px); transition: opacity .45s ease, transform .45s ease; }
     .fade-up.visible { opacity:1; transform:none; }
 
     @media (max-width: 360px) {
       .stats-row { grid-template-columns: 1fr 1fr; }
+      .ba-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
+  <!-- TOPBAR CU COUNTDOWN -->
   <div class="topbar">
-    🔥 Акция сегодня <span>|</span> Осталось мало <span>|</span> Оплата при получении
+    <div class="topbar-line1">🔥 Ofertă limitată · Plată la primire · Livrare Moldova</div>
+    <div class="topbar-line2">⏱ Акция заканчивается через: <span id="countdown">--:--</span></div>
   </div>
 
   <div class="page">
 
     <!-- HERO -->
     <div class="hero">
-      <div class="badge">Акционная цена сегодня</div>
+      <div class="badge-row">
+        <div class="badge">Акция сегодня</div>
+        <div class="badge-stock">⚠️ Осталось 7 штук</div>
+      </div>
 
       <h1>Устала тратить утро на укладку — а результат всё равно <em>не тот?</em></h1>
 
-      <p class="hero-sub">
-        С этим инструментом аккуратная укладка занимает <strong>3–5 минут</strong> — без суеты, без усилий, каждый день.
-      </p>
+      <p class="hero-sub">С этой плойкой аккуратная укладка занимает <strong>3–5 минут</strong> — без суеты, без усилий, каждый день.</p>
 
+      <!-- imagine produs -->
       <div class="media-box">
-        <img src="./img/hero.webp" alt="Укладка волос">
+        <img src="./img/hero.webp" alt="Плойка для укладки волос">
       </div>
 
-      <div class="media-box">
-        <video controls playsinline preload="metadata" poster="images/video-cover.jpg">
+      <!-- video principal -->
+      <div class="media-box" id="videoBox1">
+        <video controls playsinline preload="metadata" poster="./img/video-cover.jpg">
           <source src="./video/first_video.mp4" type="video/mp4">
         </video>
+        <div class="video-play-hint">▶ Нажми, чтобы посмотреть</div>
+      </div>
+
+      <!-- social proof bar -->
+      <div class="social-bar">
+        <div class="social-avatars">
+          <span>А</span><span>В</span><span>М</span><span>+</span>
+        </div>
+        <span><b>127 женщин</b> из Молдовы заказали за последние 30 дней</span>
       </div>
 
       <div class="stats-row">
@@ -404,8 +466,12 @@
         </div>
       </div>
 
-      <a href="#form" class="btn">💇‍♀️ ХОЧУ ПО 249 LEI</a>
-      <div class="stock-note">⚠️ Осталось мало — заявки принимаются сегодня</div>
+      <a href="#form" class="btn btn-pulse">💇‍♀️ ХОЧУ ПО 249 LEI</a>
+      <div class="stock-note">⚠️ Осталось только 7 штук по этой цене</div>
+
+      <div class="phone-cta">
+        📞 Или позвони: <a href="tel:+37378844315">+373 788 443 15</a>
+      </div>
     </div>
 
     <!-- PROBLEMS -->
@@ -415,14 +481,14 @@
         <div class="prob-item"><div class="prob-icon">😤</div><span>Волосы пушатся и не держат форму даже после укладки</span></div>
         <div class="prob-item"><div class="prob-icon">⏰</div><span>Утром уходит 20–30 минут только на волосы</span></div>
         <div class="prob-item"><div class="prob-icon">😞</div><span>К середине дня укладка уже рассыпается</span></div>
-        <div class="prob-item"><div class="prob-icon">💸</div><span>Покупала разные средства, но результат одинаковый</span></div>
+        <div class="prob-item"><div class="prob-icon">💸</div><span>Покупала разные средства — результат одинаковый</span></div>
       </div>
     </div>
 
-    <!-- SOLUTION -->
+    <!-- SOLUTION + RESULT -->
     <div class="section fade-up">
       <h2>Теперь это решается за минуты</h2>
-      <p class="section-sub">Просто проходишь по волосам — и они укладываются ровно, без пушения и без лишнего времени. Каждый день.</p>
+      <p class="section-sub">Просто проходишь по волосам — и они укладываются ровно, без пушения. Каждый день.</p>
 
       <div class="media-box">
         <img src="./img/result.jpg" alt="Результат укладки">
@@ -456,10 +522,11 @@
     <!-- VIDEO DEMO -->
     <div class="section fade-up">
       <h2>Посмотри, как это работает</h2>
-      <div class="media-box">
-        <video controls playsinline preload="metadata" poster="images/demo-cover.jpg">
+      <div class="media-box" id="videoBox2">
+        <video controls playsinline preload="metadata" poster="./img/demo-cover.jpg">
           <source src="./video/secound_video.mp4" type="video/mp4">
         </video>
+        <div class="video-play-hint">▶ Нажми, чтобы посмотреть</div>
       </div>
       <p class="video-note">Коротко и понятно — как выглядит укладка от начала до результата за несколько минут.</p>
     </div>
@@ -468,30 +535,43 @@
     <div class="section fade-up">
       <h2>Что говорят покупательницы</h2>
       <div class="reviews-grid">
+
         <div class="review">
-          <div class="stars">★★★★★</div>
-          <p>«Не ожидала, что будет такая разница. Раньше возилась минут 25, теперь за 5 — и выгляжу нормально. Беру второй.»</p>
-          <div class="review-author">Анна К.</div>
-          <div class="review-city">Кишинёв</div>
+          <div class="review-body">
+            <div class="stars">★★★★★</div>
+            <p>«Не ожидала, что будет такая разница. Раньше возилась минут 25, теперь за 5 — и выгляжу нормально. Беру второй.»</p>
+            <div class="review-author">Анна К.</div>
+            <div class="review-city">Кишинёв</div>
+            <div class="verified-badge">✓ Подтверждённая покупка</div>
+          </div>
         </div>
+
         <div class="review">
-            <div class="review-img">
-             <img src="./img/rewiu_1.jpg">
-            </div>
-          <div class="stars">★★★★★</div>
-          <p>«Купила скептически, честно. Но реально работает. Волосы держатся весь день, даже в жару. Рекомендую.»</p>
-          <div class="review-author">Виктория Л.</div>
-          <div class="review-city">Бельцы</div>
-        </div>
-        <div class="review">
-          <div class="stars">★★★★</div>
-          <p>«Подруга посоветовала. Брала не очень уверенно, но пользуюсь уже месяц — и не жалею. Утро стало проще.»</p>
-          <div class="review-author">Марина Д.</div>
-          <div class="review-city">Комрат</div>
           <div class="review-img">
-             <img src="./img/rewiu.jpg">
-            </div>
+            <img src="./img/rewiu_1.jpg" alt="Отзыв Виктория">
+          </div>
+          <div class="review-body">
+            <div class="stars">★★★★★</div>
+            <p>«Купила скептически, честно. Но реально работает. Волосы держатся весь день, даже в жару. Рекомендую.»</p>
+            <div class="review-author">Виктория Л.</div>
+            <div class="review-city">Бельцы</div>
+            <div class="verified-badge">✓ Подтверждённая покупка</div>
+          </div>
         </div>
+
+        <div class="review">
+          <div class="review-img">
+            <img src="./img/rewiu.jpg" alt="Отзыв Марина">
+          </div>
+          <div class="review-body">
+            <div class="stars">★★★★</div>
+            <p>«Подруга посоветовала. Брала не очень уверенно, но пользуюсь уже месяц — и не жалею. Утро стало проще.»</p>
+            <div class="review-author">Марина Д.</div>
+            <div class="review-city">Комрат</div>
+            <div class="verified-badge">✓ Подтверждённая покупка</div>
+          </div>
+        </div>
+
       </div>
     </div>
 
@@ -503,57 +583,63 @@
         <div class="trust-item"><div class="trust-icon">💳</div>Оплата при получении — без предоплаты</div>
         <div class="trust-item"><div class="trust-icon">📞</div>Подтверждение заказа по телефону</div>
         <div class="trust-item"><div class="trust-icon">🚚</div>Быстрая доставка по всей Молдове</div>
+        <div class="trust-item"><div class="trust-icon">✅</div>Проверяешь товар до оплаты — если не нравится, не берёшь</div>
       </div>
     </div>
 
     <!-- BOTTOM CTA -->
     <div class="section fade-up">
       <div style="background:#fdf7f9;border:1px solid #f0e0e8;border-radius:16px;padding:18px;text-align:center;margin-top:8px;">
-        <div style="font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#b04b72;margin-bottom:8px;">Сегодня последний день акции</div>
-        <h2 style="margin-bottom:6px;">249 LEI вместо 429 LEI</h2>
-        <p style="font-size:13px;color:#7f7480;margin-bottom:14px;">Заявки принимаются пока есть остаток на складе.</p>
-        <a href="#form" class="btn">💇‍♀️ ХОЧУ ПО 249 LEI</a>
-        <div class="stock-note">Без предоплаты · Оплата при получении</div>
+        <div style="font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#b04b72;margin-bottom:6px;">⏱ Акция заканчивается сегодня</div>
+        <h2 style="margin-bottom:4px;">249 LEI вместо 429 LEI</h2>
+        <p style="font-size:12px;color:#e53935;font-weight:700;margin-bottom:14px;">⚠️ Осталось только 7 штук по этой цене</p>
+        <a href="#form" class="btn btn-pulse">💇‍♀️ ХОЧУ ПО 249 LEI</a>
+        <div class="stock-note" style="color:#777;font-weight:400;margin-top:8px;">Без предоплаты · Оплата при получении</div>
       </div>
     </div>
 
     <!-- FORM -->
     <div class="form-section" id="form">
       <div class="form-box">
-        <div class="form-title">Оформить заказ.<br><em>Платишь после.</em></div>
-        <p class="form-sub">Оставь номер — перезвоним, уточним детали и подтвердим заказ. Без предоплаты.</p>
+        <div class="form-title">Оформить за <em>249 LEI.</em><br>Платишь после.</div>
+        <p class="form-sub">Оставь номер — перезвоним в течение 30 минут, уточним детали и подтвердим заказ. Без предоплаты.</p>
 
         <input class="input" id="clientName" type="text" placeholder="Твоё имя" autocomplete="name">
         <input class="input" id="clientPhone" type="tel" placeholder="Телефон: 069 123 456" autocomplete="tel">
-        <button class="btn" id="sendBtn" type="button" onclick="sendOrder()">💇‍♀️ ОФОРМИТЬ ЗА 249 LEI</button>
+        <button class="btn btn-pulse" id="sendBtn" type="button" onclick="sendOrder()">💇‍♀️ ОФОРМИТЬ ЗА 249 LEI</button>
         <div class="form-note" id="formNote">После заявки менеджер свяжется для подтверждения заказа.</div>
 
         <div class="success-box" id="successBox">
-          ✅ Заявка принята! Перезвоним в ближайшее время.
+          ✅ Заявка принята!<br>Перезвоним в течение 30 минут для подтверждения.
         </div>
 
         <div class="trust-row">
           <div class="trust-pill"><strong>🚚</strong>Доставка по Молдове</div>
           <div class="trust-pill"><strong>💳</strong>Оплата при получении</div>
-          <div class="trust-pill"><strong>📞</strong>Подтверждение по тел.</div>
+          <div class="trust-pill"><strong>📞</strong>Звоним за 30 мин</div>
+        </div>
+
+        <div class="phone-cta" style="margin-top:14px;">
+          Предпочитаешь позвонить? <a href="tel:+37378844315">+373 788 443 15</a>
         </div>
       </div>
 
       <div class="summary-box">
         <div class="summary-label">Твой заказ</div>
-        <div class="summary-row"><span>Товар</span><b>Инструмент для укладки</b></div>
+        <div class="summary-row"><span>Товар</span><b>Плойка для укладки волос</b></div>
         <div class="summary-row"><span>Обычная цена</span><b style="text-decoration:line-through;color:#8f8690;">429 LEI</b></div>
         <div class="summary-row"><span>Цена сегодня</span><b style="color:#b04b72;">249 LEI</b></div>
-        <div class="summary-row"><span>Экономия</span><b style="color:#22c55e;">-180 LEI</b></div>
-        <div class="summary-row"><span>Доставка</span><b>По Молдове</b></div>
+        <div class="summary-row"><span>Экономия</span><b style="color:#22c55e;">-180 LEI 🎉</b></div>
+        <div class="summary-row"><span>Доставка</span><b>По всей Молдове</b></div>
         <div class="summary-row"><span>Оплата</span><b>При получении</b></div>
       </div>
     </div>
 
     <div class="footer">
       <strong>SuperOferta - Shop</strong><br>
-      Chișinău, str. Rareș 32<br>
-      <span style="color:#bbb;">© 2026 Toate drepturile rezervate</span>
+      Chișinău, str. Rareș 32 · Cod fiscal: 1023600045789<br>
+      Livrare în toată Moldova · Plată la primire<br>
+      <span style="color:#bbb;">© 2026 SuperOferta - Shop</span>
     </div>
 
   </div>
@@ -565,32 +651,60 @@
         <small>Цена сегодня</small>
         <strong>249 LEI</strong>
       </div>
-      <a href="#form" class="btn" style="flex:1;font-size:clamp(13px,4vw,16px);padding:13px 10px;">Заказать сейчас →</a>
+      <a href="#form" class="btn" style="flex:1;font-size:clamp(13px,4vw,16px);padding:13px 10px;animation:none;">Заказать сейчас →</a>
     </div>
   </div>
 
   <script>
-    // Ascunde media-box daca imaginea sau videoul nu se incarca
+    // ── COUNTDOWN 24h ──
+    (function() {
+      var key = 'cd_end';
+      var stored = localStorage.getItem(key);
+      var end;
+      if (stored) {
+        end = parseInt(stored);
+      } else {
+        end = Date.now() + 23 * 3600000 + 47 * 60000;
+        try { localStorage.setItem(key, end); } catch(e){}
+      }
+      function tick() {
+        var diff = end - Date.now();
+        if (diff <= 0) { diff = 0; }
+        var h = Math.floor(diff / 3600000);
+        var m = Math.floor((diff % 3600000) / 60000);
+        var s = Math.floor((diff % 60000) / 1000);
+        document.getElementById('countdown').textContent =
+          String(h).padStart(2,'0') + ':' +
+          String(m).padStart(2,'0') + ':' +
+          String(s).padStart(2,'0');
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
+
+    // ── Ascunde video box daca fisierul lipseste ──
     document.querySelectorAll('.media-box').forEach(function(box) {
       var img = box.querySelector('img');
       var video = box.querySelector('video');
       if (img) {
-        img.addEventListener('error', function() {
-          box.style.display = 'none';
-        });
-        // daca src e gol sau placeholder
-        if (!img.src || img.src === window.location.href) {
-          box.style.display = 'none';
-        }
+        img.addEventListener('error', function() { box.style.display = 'none'; });
+        if (!img.getAttribute('src')) box.style.display = 'none';
       }
       if (video) {
         var source = video.querySelector('source');
-        if (!source || !source.src || source.src === window.location.href) {
+        if (!source || !source.getAttribute('src')) {
           box.style.display = 'none';
+        } else {
+          // ascunde hint dupa play
+          video.addEventListener('play', function() {
+            var hint = box.querySelector('.video-play-hint');
+            if (hint) hint.style.display = 'none';
+          });
         }
       }
     });
 
+    // ── Telegram ──
     const TOKEN   = '8739588541:AAH52_thSm5D64bxP4kaCk4RETiDVTC7S4Q';
     const CHAT_ID = '8297678861';
 
@@ -665,17 +779,19 @@
       }
 
       btn.disabled = true;
+      btn.style.animation = 'none';
       btn.textContent = 'Отправка...';
       note.style.color = '#7f7480';
       note.textContent = 'Пожалуйста, подождите...';
 
       const text =
-        '🛒 *Новый заказ — Инструмент для укладки волос*\n\n' +
+        '🛒 *Новый заказ — Плойка для укладки волос*\n\n' +
         '👤 Имя: ' + name + '\n' +
         '📞 Телефон: ' + phone + '\n\n' +
         '💰 Сумма: 249 LEI\n' +
         '🏷️ Скидка: -180 LEI (было 429 LEI)\n' +
-        '🚚 Доставка: по Молдове';
+        '🚚 Доставка: по Молдове\n' +
+        '💳 Оплата: при получении';
 
       try {
         const res = await fetch('https://api.telegram.org/bot' + TOKEN + '/sendMessage', {
@@ -691,7 +807,7 @@
           btn.style.boxShadow  = '0 8px 24px rgba(34,197,94,0.3)';
           btn.textContent = '✓ Заявка принята!';
           note.style.color = '#16a34a';
-          note.textContent = 'Спасибо! Перезвоним в ближайшее время для подтверждения.';
+          note.textContent = 'Спасибо! Перезвоним в течение 30 минут для подтверждения.';
           nameInput.value = '';
           phoneInput.value = '';
           nameInput.classList.remove('valid');
@@ -703,19 +819,19 @@
         }
       } catch(e) {
         btn.disabled = false;
+        btn.style.animation = 'pulse 2s ease-in-out infinite';
         btn.textContent = '💇‍♀️ ОФОРМИТЬ ЗА 249 LEI';
         note.style.color = '#e53935';
         note.textContent = '❌ Ошибка. Попробуйте ещё раз или позвоните нам.';
       }
     }
 
-    // Fade-up
+    // ── Fade-up ──
     const obs = new IntersectionObserver(entries => {
       entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.08 });
+    }, { threshold: 0.06 });
     document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
 
-    // Instant show on anchor click
     document.querySelectorAll('a[href^="#"]').forEach(link => {
       link.addEventListener('click', function() {
         const target = document.querySelector(this.getAttribute('href'));
